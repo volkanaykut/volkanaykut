@@ -93,13 +93,25 @@ Software Engineer and Full-Stack Developer with 1+ years of corporate engineerin
 
 ---
 
-### 📈 GitHub Analytics
+---
+
+### 📈 GitHub Analytics & Activity
 
 <div align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=volkanaykut&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" height="150" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=volkanaykut&layout=compact&theme=tokyonight&hide_border=true" height="150" />
+  <!-- CANLI AKTİFLİK GRAFİĞİ (ACTIVITY GRAPH) -->
+  <img src="https://github-readme-activity-graph.vercel.app/graph?username=volkanaykut&theme=tokyo-night&hide_border=true" width="100%" alt="Activity Graph" />
 </div>
 
+<br />
+
+<div align="center">
+  <!-- KATKI VE STREAK KARTLARI -->
+  <img src="https://github-readme-streak-stats.herokuapp.com/?user=volkanaykut&theme=tokyonight&hide_border=true" height="175" alt="GitHub Streak" />
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=volkanaykut&layout=compact&theme=tokyonight&hide_border=true" height="175" alt="Top Languages" />
+</div>
+
+<br />
+
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=volkanaykut&label=Profile%20Views&color=0e75b6&style=flat" alt="Profile Views" />
+  <img src="https://komarev.com/ghpvc/?username=volkanaykut&label=Profile%20Views&color=0e75b6&style=flat-square" alt="Profile Views" />
 </p>
